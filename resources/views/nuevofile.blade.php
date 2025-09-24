@@ -49,7 +49,7 @@
             <img src="{{ asset('assets/img/ima1.jpeg') }}" alt="Proyecto salchicha">
             <div class="contenido">
                 <h3>Nombre Proyecto</h3>
-                <p>se realizo este proyecto con laravel</p>
+                <p>se realizo este proyecto con lzzzzaravel</p>
                 <a href="#">Ver mas...</a>
             </div>
         </div>
