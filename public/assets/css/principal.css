@@ -1,0 +1,206 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Tipografía institucional */
+body {
+  font-family: 'Roboto', 'Segoe UI', sans-serif;
+  background: hsl(210, 8%, 5%);
+  color: #f0f0f0;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+/* Encabezado con autoridad */
+header {
+  background-color: hsl(210, 8%, 5%);
+  padding: 20px;
+  
+}
+
+header h1 {
+  font-size: 4rem;
+  color: #f1ffeb;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Navegación táctica */
+nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  margin-top: 10px;
+}
+
+nav a {
+  color: #f0f0f0;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #00B900;
+}
+
+/* Secciones */
+section {
+  margin: 40px 0;
+  padding: 20px;
+  
+}
+section h2{
+    padding-bottom: 15px;
+    text-align: center; 
+}
+section p{
+    padding-bottom: 15px;
+    text-align: center; 
+}
+/* Formulario de contacto */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input, textarea {
+  padding: 10px;
+  border: none;
+  background-color: #444;
+  color: #fff;
+}
+
+button {
+  padding: 10px;
+  background-color: #ffcc00;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #e6b800;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 0.9rem;
+  color: #aaa;
+}
+.titulos{
+    margin: 0;
+  line-height: 0.9;
+}
+.parafoTitulo{
+    margin: 0;
+    line-height: 3.9;
+}
+.linea{
+    border-top: 3px solid #00B900; 
+    margin-left: 2cm;
+    margin-right: 2cm;
+}
+
+/* CODIGO PARA EL CARD */
+.card {
+  width: 250px;
+ 
+  background-color: hsl(240, 1%, 15%);
+  padding: 20px;
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 4px 4px rgb(121, 121, 121);
+  margin: 20px auto;
+  transition: transform 0.5s ease;
+  background-image:
+    radial-gradient(circle at 20px 20px, hsl(119, 100%, 85%) 50%, transparent 0%);
+  background-size: 500px 500px;
+  
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card img {
+  border-radius: 12px;
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.contenido {
+  padding: 10px;
+  color: #0A5D0C;
+}
+
+.contenido h3 {
+  margin-bottom: 10px;
+  color: #003402; 
+}
+
+.contenido a {
+  display: inline-block;
+  margin-top: 0px;
+  color: #0A710B;
+  text-decoration: none;
+  font-weight: bold;
+}
+/* SEGUNDO CARD */
+.card2 {
+  width: 250px;
+  background-color: hsl(120, 92%, 45%);
+
+  padding: 20px;
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0.5px 0.5px 0.5px 0.5px rgb(124, 124, 124);
+  margin: 20px auto;
+  transition: transform 0.5s ease;
+  background-image:
+    radial-gradient(circle at 20px 20px, hsl(240, 1%, 15%) 50%, transparent 0%);
+  background-size: 500px 500px;
+}
+
+.card2:hover {
+  transform: scale(1.03);
+}
+
+.card2 img {
+  border-radius: 12px;
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.contenido2 {
+  padding: 10px;
+  color: #ffffffd8;
+}
+
+.contenido2 h3 {
+  margin-bottom: 10px;
+  color: #EFFFEE; 
+}
+
+.contenido2 a {
+  display: inline-block;
+  margin-top: 0px;
+  color: #fcfcfc;
+  text-decoration: none;
+  font-weight: bold;
+}
+/*CONTENEDOR DEL CARD PARA AGRUPAR*/
+.contenedor-cards {
+  display: flex;
+  justify-content: center; 
+  gap: 10px; 
+  flex-wrap: wrap; 
+  margin: 20px 0;
+}
