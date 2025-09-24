@@ -21,7 +21,7 @@
             <h1 class="compact">HUANCA MAMANI</h1>
         </div>
         <p class="parafoTitulo">Desarrollador de páginas web, con experiencia en gestión de bases de datos,
-            conocimientos en redes y en la instalación de sistemas de cámaras de seguridad.</p>
+        </p><p> conocimientos en redes y en la instalación de sistemas de cámaras de seguridad.</p>
 
     </header>
     <section class="titulos" id="proyectos">
